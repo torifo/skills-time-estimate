@@ -88,3 +88,9 @@ cp -r /tmp/skills-time-estimate/time-estimate ~/.claude/skills/
 
 - [skills-plan-before-action](https://github.com/torifo/skills-plan-before-action) — このスキルに見積もりを委譲する
 - [skills-run-tests](https://github.com/torifo/skills-run-tests) — テスト実行前にこのスキルを呼び出す
+
+---
+
+## License / ライセンス
+
+[MIT](LICENSE) © 2026 torifo
